@@ -32,7 +32,7 @@ This list includes various types of subdomain services:
 | `subdomain.me` | [Subdomain.me](https://subdomain.me/) | Offers free subdomains. | Free | No | Active | Easy to use and setup |
 | `vercel.app` | | | | | | |
 | `your-freedom.net` | [Your-Freedom](https://www.your-freedom.net/) | Offers free subdomains for its services. | Free | No | Active | Primarily focused on VPN and proxy services. |
-| `zonu.org` | [nic.zonu.org](https://nic.zonu.org/) | Free subdomains on `zonu.org`, `lo.mk`, `0484848.xyz`, and `4242000.xyz` with DNS (A/AAAA/CNAME/TXT/NS/Wildcard), REST API, DNSSEC, auto TLS, and a built-in site builder. | Free/Paid | Yes | Active | 3 free subdomains (4+ chars), 12-month renewal, 3 free sites (unlimited pages), no phone/KYC; optional paid tier for 10 domains/50 sites/MX/short names. |
+| `zonu.org` | [nic.zonu.org](https://nic.zonu.org/) | Free subdomains on `zonu.org`, `lo.mk`, `0484848.xyz`, and `4242000.xyz` with DNS (A/AAAA/CNAME/TXT/NS/Wildcard), REST API, DNSSEC, auto TLS, built-in site builder & static hosting (Zonu Builder on `builtwith.zonu.org` or custom domain). | Free/Paid | Yes | Active | Free: 3 subdomains (4+ chars), 12-month renewal, 3 hosted sites (unlimited pages, 20 blocks), no phone/KYC. Optional Premium ($3/mo or $18/yr): 10 domains, 50 sites (42 blocks, 14 themes), 17 DNS types, full WHOIS privacy proxy, and custom-domain mail via roxm.top. |
 
 ## Contributing
 
